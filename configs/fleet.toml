@@ -1,0 +1,19 @@
+# How llama-server runs on this machine. scripts/benchmark.py measures the options and rewrites this file.
+# Until then these are safe starting values for 2 x RTX 4090 (24 GB each).
+#   mode         per_gpu (one server per GPU) | split (one server over all GPUs) | single (Mac smoke test)
+#   slots        parallel sequences per server (llama.cpp --parallel)
+#   ctx_per_slot context length per sequence (prompt + generation); E1 needs about 18k
+#   cache_type   f16 | q8_0  (q8_0 halves KV-cache memory)
+
+[default]
+mode = "per_gpu"
+gpus = [0, 1]
+slots = 4
+ctx_per_slot = 18432
+cache_type = "q8_0"
+flash_attn = "on"
+base_port = 8100
+
+# per-model overrides, e.g.
+# [qwen38]
+# slots = 6

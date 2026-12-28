@@ -1,0 +1,9 @@
+# large or licensed inputs: never commit
+models/
+data/
+# outputs (raw CoTs are large; share reports, not raw data)
+results/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

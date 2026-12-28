@@ -1,0 +1,17 @@
+[project]
+name = "scaled-inkling-experiments"
+version = "0.1.0"
+description = "Scaled replications of three new findings from a Mac study of the Inkling looped model: load-bearingness, output vs CoT controllability, monitor catch rate."
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub>=0.30",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "openai>=1.60",
+    "pandas>=2.2",
+    "scipy>=1.13",
+    "pytest>=8.0",
+]
+
+[tool.uv]
+package = false

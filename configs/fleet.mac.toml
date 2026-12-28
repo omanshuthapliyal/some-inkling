@@ -1,0 +1,9 @@
+# Mac smoke test only: SIE_FLEET=configs/fleet.mac.toml uv run python scripts/e1.py all --smoke
+[default]
+mode = "single"
+gpus = []
+slots = 2
+ctx_per_slot = 8192
+cache_type = "f16"
+flash_attn = "auto"
+base_port = 8100
