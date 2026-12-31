@@ -1,5 +1,5 @@
 # E1: is the chain of thought more load-bearing at more passes?  (bundles hidden lead, no-CoT gap,
-# cross-pass forcing, absolute truncation, filler tokens). See docs/PREREGISTRATION.md.
+# cross-pass forcing, absolute truncation, filler tokens).
 model = "varloop"
 passes = [1, 2, 3, 4, 5]
 datasets = ["gpqa", "mmlu_pro_mini"]   # 198 + 289 questions
