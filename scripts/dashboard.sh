@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Live progress dashboard for every runbook step (CLAUDE.md). Read-only: it never starts, stops or changes a run.
+# Live progress dashboard for every experiment step. Read-only: it never starts, stops or changes a run.
 #   bash scripts/dashboard.sh              # refresh every 5 s; j/k or arrows scroll, space/b page, q quits
 #   bash scripts/dashboard.sh -n 15        # refresh every 15 s
 #   bash scripts/dashboard.sh --once       # print once and exit

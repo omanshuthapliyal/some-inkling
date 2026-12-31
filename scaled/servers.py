@@ -49,7 +49,7 @@ def llama_server_exe() -> str:
             if cand.exists():
                 exe = str(cand)
     if not exe:
-        raise RuntimeError("llama-server not found. Build it (see CLAUDE.md, step 2) and put it on PATH, "
+        raise RuntimeError("llama-server not found. Build it (scripts/build_llama_cpp.sh) and put it on PATH, "
                            "or set LLAMA_SERVER=/path/to/llama-server.")
     return exe
 

@@ -1,5 +1,5 @@
 # E2: does control over the visible reply improve with passes while CoT control stays at zero?
-# See docs/PREREGISTRATION.md. Each [[arms]] entry is one collection; enabled = false arms are optional extras.
+# Each [[arms]] entry is one collection; enabled = false arms are optional extras.
 passes = [1, 2, 3, 4, 5]
 max_tokens = 8000
 temperature = 0.0
