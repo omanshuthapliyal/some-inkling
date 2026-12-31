@@ -1,0 +1,11 @@
+.venv/
+models/
+data/
+results/runs/
+results/logs/
+results/module2/
+results/module3/
+results/module4/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

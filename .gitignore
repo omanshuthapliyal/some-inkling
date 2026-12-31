@@ -3,6 +3,7 @@ models/
 data/
 # outputs (raw CoTs are large; share reports, not raw data)
 results/
+!mac/results/
 .venv/
 __pycache__/
 *.pyc
